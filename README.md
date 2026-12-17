@@ -4,13 +4,8 @@ Hi 👋 My name is Supphasek Nateprapai
 Developer
 ---------
 
-I've learning to be a Fullstack Developer
+I am Fullstack Developer
 
-*   🌍  I'm based in Chumphon, Thailand
-*   ✉️  You can contact me at [Supphasek.nat@gmail.com](mailto:Supphasek.nat@gmail.com)
-*   🧠  I'm learning React
-*   ⚡  I'm working on a URL-Shortener project 
-* Try it https://client-proto-shrtner-pateezai.vercel.app/ (It's take a moment for repsonse due to free hosting)
 <p align="left">
 <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/javascript-colored.svg" width="36" height="36" alt="JavaScript" /></a>
 <a href="https://www.python.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/python-colored.svg" width="36" height="36" alt="Python" /></a>
